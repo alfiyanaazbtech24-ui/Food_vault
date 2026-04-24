@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Reusable rounded button -->
+    <style name="RoundedButton">
+        <item name="android:background">@drawable/rounded_btn</item>
+        <item name="android:textColor">@color/text_light</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Card style -->
+    <style name="FoodCard">
+        <item name="android:background">@color/card_bg</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:elevation">4dp</item>
+        <item name="android:textColor">@color/text_light</item>
+    </style>
+
+</resources>

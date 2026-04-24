@@ -1,0 +1,81 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@color/bg_dark"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- FOOD IMAGE -->
+        <ImageView
+            android:id="@+id/ivFood"
+            android:layout_width="match_parent"
+            android:layout_height="240dp"
+            android:scaleType="centerCrop"
+            android:background="#222"/>
+
+        <!-- NAME -->
+        <TextView
+            android:id="@+id/tvName"
+            android:text="Food Name"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_light"
+            android:layout_marginTop="12dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- PRICE -->
+        <TextView
+            android:id="@+id/tvPrice"
+            android:text="₹ 0.00"
+            android:textColor="@color/primary"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="6dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- DESCRIPTION CARD -->
+        <TextView
+            android:id="@+id/tvDesc"
+            android:textColor="@color/text_light"
+            android:layout_marginTop="12dp"
+            android:padding="12dp"
+            android:background="#1E1E1E"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- STEPS HEADER -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cooking Steps"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="@color/text_light"
+            android:layout_marginTop="16dp"/>
+
+        <!-- STEPS BOX (improved UI) -->
+        <TextView
+            android:id="@+id/tvSteps"
+            android:textColor="@color/text_light"
+            android:layout_marginTop="8dp"
+            android:padding="14dp"
+            android:background="#2A2A2A"
+            android:lineSpacingExtra="6dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- BUTTON -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAddToCart"
+            android:text="Add to Cart"
+            android:layout_marginTop="20dp"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"/>
+    </LinearLayout>
+</ScrollView>

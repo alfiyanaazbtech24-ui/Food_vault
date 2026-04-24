@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@color/bg_dark"
+    android:padding="12dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- TOP BAR -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView
+            android:text="Food Vault"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_light"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"/>
+
+        <!-- FAVORITES -->
+        <ImageButton
+            android:id="@+id/btnFavorites"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:contentDescription="Favorites"
+            android:src="@drawable/ic_favorite_border"
+            android:background="@android:color/transparent"/>
+
+        <!-- CART -->
+        <ImageButton
+            android:id="@+id/btnCart"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:contentDescription="Cart"
+            android:src="@android:drawable/ic_input_add"
+            android:background="@android:color/transparent"/>
+
+    </LinearLayout>
+
+    <!-- SEARCH BAR -->
+    <EditText
+        android:id="@+id/etSearch"
+        android:hint="Search dishes..."
+        android:padding="12dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/rounded_btn"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"/>
+
+    <!-- ADD RECIPE BUTTON -->
+    <Button
+        android:id="@+id/btnAddRecipe"
+        android:text="Add Recipe"
+        android:layout_marginTop="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <!-- GRID -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerFood"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="10dp"/>
+
+</LinearLayout>

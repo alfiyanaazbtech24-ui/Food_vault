@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@color/bg_dark">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Title -->
+        <TextView
+            android:text="Add New Recipe"
+            android:textColor="@color/text_light"
+            android:textStyle="bold"
+            android:textSize="24sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- Recipe Name -->
+        <EditText
+            android:id="@+id/etRecipeName"
+            android:hint="Recipe name"
+            android:background="@drawable/rounded_btn"
+            android:padding="12dp"
+            android:textColor="@color/text_light"
+            android:layout_marginTop="14dp"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"/>
+
+        <!-- Optional Image Button -->
+        <Button
+            android:id="@+id/btnChooseImage"
+            android:text="Choose Image (Optional)"
+            android:layout_marginTop="14dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Recipe Steps -->
+        <EditText
+            android:id="@+id/etRecipeSteps"
+            android:hint="Recipe steps"
+            android:gravity="top"
+            android:minLines="5"
+            android:background="@drawable/rounded_btn"
+            android:padding="12dp"
+            android:textColor="@color/text_light"
+            android:layout_marginTop="14dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- ADD BUTTON -->
+        <Button
+            android:id="@+id/btnAddRecipe"
+            android:text="Add Recipe"
+            android:layout_marginTop="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+</ScrollView>
